@@ -1,0 +1,204 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #0f1111;
+  padding: 3px 5%;
+}
+.bar{
+  
+  height: 50px;
+  width: 40px;
+  color: #f8f9fa;
+
+  margin-top: 20px;
+  
+  
+}
+
+
+
+
+.navbar .logo img {
+  height: 70px;
+  width: 70px;
+  border-radius: 50%;
+  margin-right: 100px;
+  
+}
+
+.navbar nav ul {
+  display: flex;
+  gap: 70px;
+  list-style: none;
+  margin-left: 250px;
+}
+
+.navbar nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: bold;
+  
+}
+
+
+ header nav ul li a {
+  border:1.5px solid transparent;
+}
+
+header nav ul li a:hover{
+    border: 1.5px solid white;
+}
+
+.login-btn a {
+  background: #fff;
+  padding: 8px 16px;
+  border-radius: 20px;
+  color: #000;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+
+.hero {
+  height: 60vh;
+  background: url("https://travel12go.in/wp-content/uploads/2021/08/best-time-to-visit-Jharkhand-01.webp") no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.4);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.btn {
+  background: orange;
+  padding: 12px 24px;
+  color: white;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background: #cc6600;
+}
+
+
+.explore-section {
+  padding: 60px 10%;
+  background: #f8f9fa;
+}
+
+.explore-section h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 160px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  object-fit: cover;
+}
+
+.card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+  color: #222;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+
+.homestay {
+  padding: 60px 10%;
+  background: #fff;
+}
+
+.homestay h2 {
+  font-size: 2rem;
+  margin-bottom: 25px;
+}
+
+.homestay-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 25px;
+}
+
+.homestay-content img {
+  width: 320px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.homestay-content p {
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+}
+
+
+.footer {
+  background:#006000 ;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.95rem;
+}
